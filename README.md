@@ -4,7 +4,7 @@
 
 ## English
 
-This repo reads public G2 data with Python or curl. You can search software products by keyword and read a product's profile, user reviews, and alternatives. You need one EveryInfra API key. You do not need a G2 account or cookie. The same API also works as an MCP tool in Claude and Cursor. Billing is per call: these 4 capabilities cost $1.39 per 1,000 calls (about $0.0014 per call). Failed calls and empty results are not charged. The EveryInfra G2 API has 7 capabilities, all listed on the platform page: <https://everyinfra.com/en/g2-api?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+This repo reads public G2 data with Python or curl. You can search software products by keyword and read a product's profile, user reviews, and alternatives. You need one EveryInfra API key. You do not need a G2 account or cookie. The same API also works as an MCP tool in Claude and Cursor. Billing is per call: these 4 capabilities cost $1.39 per 1,000 calls (about $0.0014 per call). Failed calls and empty results are not charged. The EveryInfra G2 API has 7 capabilities, all listed on the platform page: <https://everyinfra.com/en/g2-api?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=en_intro>
 
 ### Quick start
 
@@ -20,7 +20,7 @@ python main.py alternatives https://www.g2.com/products/slack/reviews --out alte
 ```
 
 - Without `--out`, the command prints the first 3 rows as JSON. With `--out`, it saves a .csv or .json file. The CSV has a BOM, so Excel opens it without garbled text.
-- Register at everyinfra.com, then create the API key in the console. Steps: <https://everyinfra.com/en/docs?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api#quickstart>
+- Register at everyinfra.com, then create the API key in the console. Steps: <https://everyinfra.com/en/docs?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=en_quickstart#quickstart>
 
 ### curl
 
@@ -58,7 +58,7 @@ Cursor and other clients that read `mcp.json` ([examples/mcp.json](examples/mcp.
 }
 ```
 
-Custom connectors in Claude on the web and desktop, and ChatGPT, accept only a URL. Enter <https://api.everyinfra.com/mcp/all>, sign in to EveryInfra when asked, and allow access. You do not need to enter a key. Full steps: <https://everyinfra.com/en/mcp-server?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+Custom connectors in Claude on the web and desktop, and ChatGPT, accept only a URL. Enter <https://api.everyinfra.com/mcp/all>, sign in to EveryInfra when asked, and allow access. You do not need to enter a key. Full steps: <https://everyinfra.com/en/mcp-server?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=en_mcp>
 
 ### Price
 
@@ -70,8 +70,8 @@ Custom connectors in Claude on the web and desktop, and ChatGPT, accept only a U
 | `alternatives` | $1.39 |
 
 - Billing is per call, about $0.0014 each. Failed calls, empty results, parameter errors, and authentication failures are not charged.
-- A new account gets a $1 trial allowance, valid for 24 hours. No credit card is needed. How to claim it: <https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
-- Prices for the other 3 G2 capabilities are on the platform page: <https://everyinfra.com/en/g2-api?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+- A new account gets a $1 trial allowance, valid for 24 hours. No credit card is needed. How to claim it: <https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=en_pricing>
+- Prices for the other 3 G2 capabilities are on the platform page: <https://everyinfra.com/en/g2-api?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=en_pricing>
 
 ### Fields
 
@@ -95,7 +95,7 @@ These are the fields that the 4 capabilities returned in our test. Each meaning 
 | `platform` | Source platform identifier, the same as platform in the request (for example xiaohongshu, tiktok). |
 | `rating_scale` | Maximum of rating in the same row: 5 for five-star scales, 10 for ten-point scales. |
 
-All parameters and fields: <https://everyinfra.com/en/g2-api/search?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+All parameters and fields: <https://everyinfra.com/en/g2-api/search?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=en_fields_search>
 
 #### `profile` (profile or object details)
 
@@ -117,7 +117,7 @@ All parameters and fields: <https://everyinfra.com/en/g2-api/search?utm_source=g
 | `platform` | Source platform identifier, the same as platform in the request (for example xiaohongshu, tiktok). |
 | `rating_scale` | Maximum of rating in the same row: 5 for five-star scales, 10 for ten-point scales. |
 
-All parameters and fields: <https://everyinfra.com/en/g2-api/profile?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+All parameters and fields: <https://everyinfra.com/en/g2-api/profile?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=en_fields_profile>
 
 #### `reviews` (reviews)
 
@@ -142,7 +142,7 @@ All parameters and fields: <https://everyinfra.com/en/g2-api/profile?utm_source=
 | `rating_scale` | Maximum of rating in the same row: 5 for five-star scales, 10 for ten-point scales. |
 | `responses` | The vendor's responses to the review. |
 
-All parameters and fields: <https://everyinfra.com/en/g2-api/reviews?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+All parameters and fields: <https://everyinfra.com/en/g2-api/reviews?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=en_fields_reviews>
 
 #### `alternatives` (alternatives)
 
@@ -161,7 +161,7 @@ All parameters and fields: <https://everyinfra.com/en/g2-api/reviews?utm_source=
 | `platform` | Source platform identifier, the same as platform in the request (for example xiaohongshu, tiktok). |
 | `rating_scale` | Maximum of rating in the same row: 5 for five-star scales, 10 for ten-point scales. |
 
-All parameters and fields: <https://everyinfra.com/en/g2-api/alternatives?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+All parameters and fields: <https://everyinfra.com/en/g2-api/alternatives?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=en_fields_alternatives>
 
 ### FAQ
 
@@ -171,11 +171,11 @@ No. Send the `Authorization: Bearer` header with your API key. The request body 
 
 **How much does it cost? Are failed calls charged? Is there a free allowance?**
 
-Billing is per call, from $1.39 per 1,000 calls. Failed calls, empty results, parameter errors, and authentication failures are not charged. A new account gets a $1 trial allowance, valid for 24 hours. No credit card is needed. How to claim it: <https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+Billing is per call, from $1.39 per 1,000 calls. Failed calls, empty results, parameter errors, and authentication failures are not charged. A new account gets a $1 trial allowance, valid for 24 hours. No credit card is needed. How to claim it: <https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=en_faq>
 
 **Can I connect the G2 API to Claude or Cursor?**
 
-Yes. The remote MCP URL is <https://api.everyinfra.com/mcp>. Add the `Authorization: Bearer` header with your API key. You install no local program. Setup for Claude, Cursor, ChatGPT, and Claude Code: <https://everyinfra.com/en/mcp-server?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>.
+Yes. The remote MCP URL is <https://api.everyinfra.com/mcp>. Add the `Authorization: Bearer` header with your API key. You install no local program. Setup for Claude, Cursor, ChatGPT, and Claude Code: <https://everyinfra.com/en/mcp-server?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=en_faq>.
 
 **What legal points apply when I use G2 data?**
 
@@ -193,7 +193,7 @@ The EveryInfra G2 API has 7 capabilities:
 - product comparison
 - category
 
-Parameters and return fields for each capability are on the platform page: <https://everyinfra.com/en/g2-api?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+Parameters and return fields for each capability are on the platform page: <https://everyinfra.com/en/g2-api?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=en_faq>
 
 ### Tested
 
@@ -208,7 +208,7 @@ Before release, we ran the 4 commands in Quick start against the live API with t
 
 ## 中文
 
-本仓库用 Python 或 curl 读 G2 公开数据：按关键词搜软件产品，读产品资料、用户评价和同类替代产品。只需一把 EveryInfra API Key，不用 G2 账号和 Cookie，也能作为 MCP 工具接进 Claude、Cursor。按调用次数计费，这 4 个能力每千次 $1.39（每次约 $0.0014），失败和空结果不收费。G2 共 7 个能力：<https://everyinfra.com/g2-api?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+本仓库用 Python 或 curl 读 G2 公开数据：按关键词搜软件产品，读产品资料、用户评价和同类替代产品。只需一把 EveryInfra API Key，不用 G2 账号和 Cookie，也能作为 MCP 工具接进 Claude、Cursor。按调用次数计费，这 4 个能力每千次 $1.39（每次约 $0.0014），失败和空结果不收费。G2 共 7 个能力：<https://everyinfra.com/g2-api?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=zh_intro>
 
 ### 快速开始
 
@@ -224,7 +224,7 @@ python main.py alternatives https://www.g2.com/products/slack/reviews --out alte
 ```
 
 - 不加 `--out` 时打印前 3 条 JSON；加 `--out` 存成 .csv 或 .json。CSV 带 BOM，Excel 直接打开不乱码。
-- API Key 在 everyinfra.com 注册后到控制台创建，步骤见 <https://everyinfra.com/docs?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api#quickstart>
+- API Key 在 everyinfra.com 注册后到控制台创建，步骤见 <https://everyinfra.com/docs?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=zh_quickstart#quickstart>
 
 ### 用 curl 调
 
@@ -262,7 +262,7 @@ Cursor 等读 `mcp.json` 的客户端（[examples/mcp.json](examples/mcp.json)�
 }
 ```
 
-Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：填 <https://api.everyinfra.com/mcp/all>，连接时登录 EveryInfra 并允许，不用填 Key。完整步骤见 <https://everyinfra.com/mcp-server?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：填 <https://api.everyinfra.com/mcp/all>，连接时登录 EveryInfra 并允许，不用填 Key。完整步骤见 <https://everyinfra.com/mcp-server?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=zh_mcp>
 
 ### 价格
 
@@ -274,8 +274,8 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 | 同类替代产品 | `alternatives` | $1.39 |
 
 - 按调用次数计费，每次约 $0.0014；失败、空结果、参数错误和鉴权失败都不收费。
-- 新账号有 $1 试用额度，24 小时内有效，不用信用卡，领取方式见 <https://everyinfra.com/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
-- G2 其他 3 个能力的单价见平台页 <https://everyinfra.com/g2-api?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+- 新账号有 $1 试用额度，24 小时内有效，不用信用卡，领取方式见 <https://everyinfra.com/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=zh_pricing>
+- G2 其他 3 个能力的单价见平台页 <https://everyinfra.com/g2-api?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=zh_pricing>
 
 ### 返回字段
 
@@ -299,7 +299,7 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 | `platform` | 数据来源平台标识，与请求里的 platform 一致（如 xiaohongshu、tiktok）。 |
 | `rating_scale` | 上一列 `rating` 的满分。 |
 
-完整参数和字段：<https://everyinfra.com/g2-api/search?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+完整参数和字段：<https://everyinfra.com/g2-api/search?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=zh_fields_search>
 
 #### `profile`（主页或对象详情）
 
@@ -321,7 +321,7 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 | `platform` | 数据来源平台标识，与请求里的 platform 一致（如 xiaohongshu、tiktok）。 |
 | `rating_scale` | 上一列 `rating` 的满分。 |
 
-完整参数和字段：<https://everyinfra.com/g2-api/profile?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+完整参数和字段：<https://everyinfra.com/g2-api/profile?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=zh_fields_profile>
 
 #### `reviews`（评价）
 
@@ -346,7 +346,7 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 | `rating_scale` | 上一列 `rating` 的满分。 |
 | `responses` | 厂商对评价的回复。 |
 
-完整参数和字段：<https://everyinfra.com/g2-api/reviews?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+完整参数和字段：<https://everyinfra.com/g2-api/reviews?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=zh_fields_reviews>
 
 #### `alternatives`（同类替代产品）
 
@@ -365,7 +365,7 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 | `platform` | 数据来源平台标识，与请求里的 platform 一致（如 xiaohongshu、tiktok）。 |
 | `rating_scale` | 上一列 `rating` 的满分。 |
 
-完整参数和字段：<https://everyinfra.com/g2-api/alternatives?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+完整参数和字段：<https://everyinfra.com/g2-api/alternatives?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=zh_fields_alternatives>
 
 ### 常见问题
 
@@ -375,11 +375,11 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 
 **怎么收费？失败了收不收钱？有免费额度吗？**
 
-按调用次数计费，每千次 $1.39 起。失败、空结果、参数错误和鉴权失败都不收费。新账号有 $1 试用额度，24 小时内有效，不用信用卡，领取方式见定价页 <https://everyinfra.com/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+按调用次数计费，每千次 $1.39 起。失败、空结果、参数错误和鉴权失败都不收费。新账号有 $1 试用额度，24 小时内有效，不用信用卡，领取方式见定价页 <https://everyinfra.com/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=zh_faq>
 
 **能把 G2 接口接进 Claude、Cursor 吗？**
 
-能，远程 MCP 地址是 <https://api.everyinfra.com/mcp>，请求头加 `Authorization: Bearer` 和 API Key，不用装本地程序。Claude、Cursor、ChatGPT、Claude Code 配置见 <https://everyinfra.com/mcp-server?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>。
+能，远程 MCP 地址是 <https://api.everyinfra.com/mcp>，请求头加 `Authorization: Bearer` 和 API Key，不用装本地程序。Claude、Cursor、ChatGPT、Claude Code 配置见 <https://everyinfra.com/mcp-server?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=zh_faq>。
 
 **用 G2 数据要注意哪些合规问题？**
 
@@ -387,7 +387,7 @@ EveryInfra 服务条款要求你自行确保数据用法符合适用法律和相
 
 **可以拿到 G2 的哪些数据？**
 
-G2 有 7 个能力：关键词搜索、主页或对象详情、评价、厂商资料、同类替代产品、产品对比、分类列表。每个能力的参数和返回字段见平台页 <https://everyinfra.com/g2-api?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api>
+G2 有 7 个能力：关键词搜索、主页或对象详情、评价、厂商资料、同类替代产品、产品对比、分类列表。每个能力的参数和返回字段见平台页 <https://everyinfra.com/g2-api?utm_source=github&utm_medium=example_repo&utm_campaign=g2-api&utm_content=zh_faq>
 
 ### 实测记录
 
